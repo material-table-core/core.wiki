@@ -1,1 +1,3 @@
-Welcome to the core wiki!
+Proposals for `@material-table/core@alpha`.
+
+
